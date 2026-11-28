@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T15:02+00:00",
+ "actualizado": "2026-11-28T14:10+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
@@ -11,25 +11,25 @@
    "empresa": "Pfizer",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 77
+   "ofertas": 78
   },
   {
    "empresa": "Amgen",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 99
+   "ofertas": 100
   },
   {
    "empresa": "Bristol Myers Squibb",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 67
+   "ofertas": 66
   },
   {
    "empresa": "MSD",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 61
+   "ofertas": 62
   },
   {
    "empresa": "Evotec",
@@ -53,7 +53,7 @@
    "empresa": "Gilead",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 43
+   "ofertas": 44
   },
   {
    "empresa": "Rovi",
@@ -77,37 +77,37 @@
    "empresa": "Lonza",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 281
+   "ofertas": 283
   },
   {
    "empresa": "Ferring",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 25
+   "ofertas": 24
   },
   {
    "empresa": "Sartorius",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 101
+   "ofertas": 102
   },
   {
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 484
+   "ofertas": 498
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 236
+   "ofertas": 233
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 273
+   "ofertas": 263
   },
   {
    "empresa": "Labcorp",
@@ -120,31 +120,31 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 82
+   "ofertas": 81
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 218
+   "ofertas": 219
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 99
+   "ofertas": 98
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 262
+   "ofertas": 258
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 289
+   "ofertas": 288
   },
   {
    "empresa": "Parexel",
@@ -156,13 +156,13 @@
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 355
+   "ofertas": 350
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 8
+   "ofertas": 6
   },
   {
    "empresa": "Novartis",
@@ -184,7 +184,7 @@
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 1521,
+  "publicada hace más de 30 días": 1539,
   "bolsa de traductores": 134,
   "bolsa 'Save for Later'": 12
  }
