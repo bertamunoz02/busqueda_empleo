@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-11-28T14:10+00:00",
+ "actualizado": "2026-11-29T14:13+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": true,
-   "ofertas": 903
+   "ofertas": 910
   },
   {
    "empresa": "Pfizer",
@@ -95,19 +95,19 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 498
+   "ofertas": 493
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 233
+   "ofertas": 221
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 263
+   "ofertas": 272
   },
   {
    "empresa": "Labcorp",
@@ -138,13 +138,13 @@
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 258
+   "ofertas": 257
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 288
+   "ofertas": 285
   },
   {
    "empresa": "Parexel",
@@ -184,7 +184,7 @@
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 1539,
+  "publicada hace más de 30 días": 1601,
   "bolsa de traductores": 134,
   "bolsa 'Save for Later'": 12
  }
