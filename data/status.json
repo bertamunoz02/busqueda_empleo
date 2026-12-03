@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-01T23:49+00:00",
+ "actualizado": "2026-12-03T04:58+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 434
+   "conservadas": 432
   },
   {
    "empresa": "Pfizer",
@@ -32,8 +32,9 @@
   {
    "empresa": "MSD",
    "tipo": "workday",
-   "ok": true,
-   "ofertas": 53
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "conservadas": 53
   },
   {
    "empresa": "Evotec",
@@ -109,38 +110,38 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 475
+   "ofertas": 461
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 215
+   "ofertas": 204
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 228
+   "ofertas": 218
   },
   {
    "empresa": "Labcorp",
    "tipo": "sitemap",
    "ok": false,
    "error": "RuntimeError: el sitemap no contiene URLs de ofertas",
-   "conservadas": 16
+   "conservadas": 14
   },
   {
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 84
+   "ofertas": 85
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 224
+   "ofertas": 226
   },
   {
    "empresa": "Eli Lilly",
@@ -152,13 +153,13 @@
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 225
+   "ofertas": 41
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 279
+   "ofertas": 275
   },
   {
    "empresa": "Parexel",
@@ -170,19 +171,19 @@
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 353
+   "ofertas": 349
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 1
+   "ofertas": 6
   },
   {
    "empresa": "Novartis",
    "tipo": "html",
    "ok": true,
-   "ofertas": 161
+   "ofertas": 38
   },
   {
    "empresa": "BioMarin",
@@ -194,11 +195,11 @@
    "empresa": "Medpace",
    "tipo": "api_json",
    "ok": true,
-   "ofertas": 288
+   "ofertas": 290
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 771,
+  "publicada hace más de 30 días": 803,
   "bolsa 'Save for Later'": 14
  }
 }
