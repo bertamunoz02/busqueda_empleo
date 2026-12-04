@@ -1,68 +1,68 @@
 {
- "actualizado": "2026-12-03T04:58+00:00",
+ "actualizado": "2026-12-04T05:55+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 432
+   "conservadas": 399
   },
   {
    "empresa": "Pfizer",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 68
+   "conservadas": 65
   },
   {
    "empresa": "Amgen",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 63
+   "conservadas": 60
   },
   {
    "empresa": "Bristol Myers Squibb",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 41
+   "conservadas": 38
   },
   {
    "empresa": "MSD",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 53
+   "conservadas": 51
   },
   {
    "empresa": "Evotec",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 19
+   "conservadas": 18
   },
   {
    "empresa": "Almirall",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 18
+   "conservadas": 17
   },
   {
    "empresa": "Viatris",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 60
+   "conservadas": 57
   },
   {
    "empresa": "Gilead",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 27
+   "conservadas": 25
   },
   {
    "empresa": "Rovi",
@@ -83,14 +83,14 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 66
+   "conservadas": 61
   },
   {
    "empresa": "Lonza",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 161
+   "conservadas": 159
   },
   {
    "empresa": "Ferring",
@@ -104,32 +104,32 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 55
+   "conservadas": 54
   },
   {
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 461
+   "ofertas": 475
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 204
+   "ofertas": 209
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 218
+   "ofertas": 234
   },
   {
    "empresa": "Labcorp",
    "tipo": "sitemap",
    "ok": false,
    "error": "RuntimeError: el sitemap no contiene URLs de ofertas",
-   "conservadas": 14
+   "conservadas": 12
   },
   {
    "empresa": "Fortrea",
@@ -141,7 +141,7 @@
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 226
+   "ofertas": 233
   },
   {
    "empresa": "Eli Lilly",
@@ -153,53 +153,53 @@
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 41
+   "ofertas": 212
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 275
+   "ofertas": 259
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 73
+   "ofertas": 76
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 349
+   "ofertas": 345
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 6
+   "ofertas": 5
   },
   {
    "empresa": "Novartis",
    "tipo": "html",
    "ok": true,
-   "ofertas": 38
+   "ofertas": 148
   },
   {
    "empresa": "BioMarin",
    "tipo": "html",
    "ok": true,
-   "ofertas": 41
+   "ofertas": 40
   },
   {
    "empresa": "Medpace",
    "tipo": "api_json",
    "ok": true,
-   "ofertas": 290
+   "ofertas": 291
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 803,
-  "bolsa 'Save for Later'": 14
+  "publicada hace más de 30 días": 800,
+  "bolsa 'Save for Later'": 16
  }
 }
