@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-07T16:57+00:00",
+ "actualizado": "2026-12-08T16:40+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 355
+   "conservadas": 341
   },
   {
    "empresa": "Pfizer",
@@ -41,7 +41,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 16
+   "conservadas": 14
   },
   {
    "empresa": "Almirall",
@@ -55,14 +55,14 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 52
+   "conservadas": 50
   },
   {
    "empresa": "Gilead",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 24
+   "conservadas": 23
   },
   {
    "empresa": "Rovi",
@@ -76,21 +76,21 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 22
+   "conservadas": 21
   },
   {
    "empresa": "Ipsen",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 46
+   "conservadas": 44
   },
   {
    "empresa": "Lonza",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 135
+   "conservadas": 133
   },
   {
    "empresa": "Ferring",
@@ -110,19 +110,19 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 475
+   "ofertas": 484
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 205
+   "ofertas": 208
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 231
+   "ofertas": 226
   },
   {
    "empresa": "Labcorp",
@@ -141,7 +141,7 @@
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 232
+   "ofertas": 227
   },
   {
    "empresa": "Eli Lilly",
@@ -153,43 +153,43 @@
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 222
+   "ofertas": 76
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 262
+   "ofertas": 263
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 76
+   "ofertas": 74
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 346
+   "ofertas": 343
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 7
+   "ofertas": 5
   },
   {
    "empresa": "Novartis",
    "tipo": "html",
    "ok": true,
-   "ofertas": 58
+   "ofertas": 130
   },
   {
    "empresa": "BioMarin",
    "tipo": "html",
    "ok": true,
-   "ofertas": 32
+   "ofertas": 31
   },
   {
    "empresa": "Medpace",
@@ -199,7 +199,7 @@
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 772,
-  "bolsa 'Save for Later'": 15
+  "publicada hace más de 30 días": 805,
+  "bolsa 'Save for Later'": 11
  }
 }
