@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T16:40+00:00",
+ "actualizado": "2026-12-09T18:55+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
@@ -110,19 +110,19 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 484
+   "ofertas": 497
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 208
+   "ofertas": 215
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 226
+   "ofertas": 224
   },
   {
    "empresa": "Labcorp",
@@ -141,55 +141,55 @@
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 227
+   "ofertas": 223
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 104
+   "ofertas": 96
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 76
+   "ofertas": 236
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 263
+   "ofertas": 275
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 74
+   "ofertas": 76
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 343
+   "ofertas": 347
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 5
+   "ofertas": 7
   },
   {
    "empresa": "Novartis",
    "tipo": "html",
    "ok": true,
-   "ofertas": 130
+   "ofertas": 69
   },
   {
    "empresa": "BioMarin",
    "tipo": "html",
    "ok": true,
-   "ofertas": 31
+   "ofertas": 30
   },
   {
    "empresa": "Medpace",
@@ -199,7 +199,7 @@
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 805,
-  "bolsa 'Save for Later'": 11
+  "publicada hace más de 30 días": 756,
+  "bolsa 'Save for Later'": 12
  }
 }
