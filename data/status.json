@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-09T18:55+00:00",
+ "actualizado": "2026-12-10T20:50+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 341
+   "conservadas": 340
   },
   {
    "empresa": "Pfizer",
@@ -116,68 +116,68 @@
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 215
+   "ofertas": 214
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 224
+   "ofertas": 246
   },
   {
    "empresa": "Labcorp",
    "tipo": "sitemap",
    "ok": false,
    "error": "RuntimeError: el sitemap no contiene URLs de ofertas",
-   "conservadas": 11
+   "conservadas": 10
   },
   {
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 87
+   "ofertas": 88
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 223
+   "ofertas": 221
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 96
+   "ofertas": 97
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 236
+   "ofertas": 244
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 275
+   "ofertas": 276
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 76
+   "ofertas": 72
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 347
+   "ofertas": 350
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 7
+   "ofertas": 6
   },
   {
    "empresa": "Novartis",
@@ -189,17 +189,17 @@
    "empresa": "BioMarin",
    "tipo": "html",
    "ok": true,
-   "ofertas": 30
+   "ofertas": 29
   },
   {
    "empresa": "Medpace",
    "tipo": "api_json",
    "ok": true,
-   "ofertas": 293
+   "ofertas": 294
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 756,
+  "publicada hace más de 30 días": 805,
   "bolsa 'Save for Later'": 12
  }
 }
