@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:07+00:00",
+ "actualizado": "2026-12-16T15:57+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
@@ -13,7 +13,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 60
+   "conservadas": 58
   },
   {
    "empresa": "Amgen",
@@ -90,7 +90,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 91
+   "conservadas": 90
   },
   {
    "empresa": "Ferring",
@@ -110,19 +110,19 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 521
+   "ofertas": 517
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 208
+   "ofertas": 204
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 295
+   "ofertas": 323
   },
   {
    "empresa": "Labcorp",
@@ -141,7 +141,7 @@
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 223
+   "ofertas": 224
   },
   {
    "empresa": "Eli Lilly",
@@ -153,13 +153,13 @@
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 239
+   "ofertas": 250
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 290
+   "ofertas": 278
   },
   {
    "empresa": "Parexel",
@@ -171,25 +171,25 @@
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 344
+   "ofertas": 353
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 1
+   "ofertas": 8
   },
   {
    "empresa": "Novartis",
    "tipo": "html",
    "ok": true,
-   "ofertas": 99
+   "ofertas": 61
   },
   {
    "empresa": "BioMarin",
    "tipo": "html",
    "ok": true,
-   "ofertas": 31
+   "ofertas": 35
   },
   {
    "empresa": "Medpace",
@@ -199,7 +199,7 @@
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 782,
-  "bolsa 'Save for Later'": 15
+  "publicada hace más de 30 días": 756,
+  "bolsa 'Save for Later'": 14
  }
 }
