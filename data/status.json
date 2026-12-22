@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-21T12:56+00:00",
+ "actualizado": "2026-12-22T12:39+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 165
+   "conservadas": 150
   },
   {
    "empresa": "Pfizer",
@@ -20,106 +20,108 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 30
+   "conservadas": 26
   },
   {
    "empresa": "Bristol Myers Squibb",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 23
+   "conservadas": 20
   },
   {
    "empresa": "MSD",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 39
+   "conservadas": 37
   },
   {
    "empresa": "Evotec",
    "tipo": "workday",
-   "ok": true,
-   "ofertas": 22
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "conservadas": 22
   },
   {
    "empresa": "Almirall",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 9
+   "conservadas": 7
   },
   {
    "empresa": "Viatris",
    "tipo": "workday",
-   "ok": true,
-   "ofertas": 163
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "conservadas": 143
   },
   {
    "empresa": "Gilead",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 9
+   "conservadas": 7
   },
   {
    "empresa": "Rovi",
    "tipo": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 32
+   "ok": true,
+   "ofertas": 47
   },
   {
    "empresa": "Regeneron",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 12
+   "conservadas": 11
   },
   {
    "empresa": "Ipsen",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 20
+   "conservadas": 18
   },
   {
    "empresa": "Lonza",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 60
+   "conservadas": 55
   },
   {
    "empresa": "Ferring",
    "tipo": "workday",
-   "ok": true,
-   "ofertas": 19
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "conservadas": 19
   },
   {
    "empresa": "Sartorius",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 25
+   "conservadas": 23
   },
   {
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 531
+   "ofertas": 536
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 213
+   "ofertas": 231
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 270
+   "ofertas": 280
   },
   {
    "empresa": "Labcorp",
@@ -132,43 +134,43 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 88
+   "ofertas": 86
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 225
+   "ofertas": 228
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 99
+   "ofertas": 96
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 231
+   "ofertas": 242
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 280
+   "ofertas": 282
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 84
+   "ofertas": 85
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 357
+   "ofertas": 355
   },
   {
    "empresa": "ICON",
@@ -194,11 +196,11 @@
    "tipo": "api_json",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "conservadas": 66
+   "conservadas": 63
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 597,
-  "bolsa 'Save for Later'": 14
+  "publicada hace más de 30 días": 621,
+  "bolsa 'Save for Later'": 13
  }
 }
