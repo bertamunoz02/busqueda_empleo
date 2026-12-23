@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T12:39+00:00",
+ "actualizado": "2026-12-23T12:16+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
@@ -41,7 +41,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 22
+   "conservadas": 19
   },
   {
    "empresa": "Almirall",
@@ -55,7 +55,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 143
+   "conservadas": 69
   },
   {
    "empresa": "Gilead",
@@ -67,8 +67,9 @@
   {
    "empresa": "Rovi",
    "tipo": "workday",
-   "ok": true,
-   "ofertas": 47
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "conservadas": 46
   },
   {
    "empresa": "Regeneron",
@@ -96,7 +97,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 19
+   "conservadas": 13
   },
   {
    "empresa": "Sartorius",
@@ -109,19 +110,19 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 536
+   "ofertas": 545
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 231
+   "ofertas": 246
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 280
+   "ofertas": 278
   },
   {
    "empresa": "Labcorp",
@@ -134,49 +135,49 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 86
+   "ofertas": 84
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 228
+   "ofertas": 233
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 96
+   "ofertas": 97
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 242
+   "ofertas": 252
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 282
+   "ofertas": 271
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 85
+   "ofertas": 78
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 355
+   "ofertas": 362
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 10
+   "ofertas": 6
   },
   {
    "empresa": "Novartis",
@@ -200,7 +201,7 @@
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 621,
-  "bolsa 'Save for Later'": 13
+  "publicada hace más de 30 días": 572,
+  "bolsa 'Save for Later'": 14
  }
 }
