@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:16+00:00",
+ "actualizado": "2026-12-24T12:25+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
@@ -69,21 +69,21 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 46
+   "conservadas": 27
   },
   {
    "empresa": "Regeneron",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 11
+   "conservadas": 10
   },
   {
    "empresa": "Ipsen",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 18
+   "conservadas": 16
   },
   {
    "empresa": "Lonza",
@@ -110,19 +110,19 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 545
+   "ofertas": 546
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 246
+   "ofertas": 250
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 278
+   "ofertas": 224
   },
   {
    "empresa": "Labcorp",
@@ -135,43 +135,43 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 84
+   "ofertas": 85
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 233
+   "ofertas": 230
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 97
+   "ofertas": 95
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 252
+   "ofertas": 254
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 271
+   "ofertas": 268
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 78
+   "ofertas": 76
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 362
+   "ofertas": 358
   },
   {
    "empresa": "ICON",
