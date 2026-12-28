@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-27T11:46+00:00",
+ "actualizado": "2026-12-28T14:12+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 99
+   "conservadas": 76
   },
   {
    "empresa": "Pfizer",
@@ -20,21 +20,21 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 14
+   "conservadas": 8
   },
   {
    "empresa": "Bristol Myers Squibb",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 9
+   "conservadas": 4
   },
   {
    "empresa": "MSD",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 23
+   "conservadas": 17
   },
   {
    "empresa": "Evotec",
@@ -48,49 +48,49 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 2
+   "conservadas": 1
   },
   {
    "empresa": "Viatris",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 62
+   "conservadas": 59
   },
   {
    "empresa": "Gilead",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 4
+   "conservadas": 1
   },
   {
    "empresa": "Rovi",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 24
+   "conservadas": 23
   },
   {
    "empresa": "Regeneron",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 8
+   "conservadas": 7
   },
   {
    "empresa": "Ipsen",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 60
+   "conservadas": 32
   },
   {
    "empresa": "Lonza",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 34
+   "conservadas": 20
   },
   {
    "empresa": "Ferring",
@@ -104,25 +104,25 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 14
+   "conservadas": 12
   },
   {
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 541
+   "ofertas": 537
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 249
+   "ofertas": 247
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 209
+   "ofertas": 202
   },
   {
    "empresa": "Labcorp",
@@ -135,31 +135,31 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 85
+   "ofertas": 86
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 229
+   "ofertas": 228
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 90
+   "ofertas": 94
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 246
+   "ofertas": 245
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 260
+   "ofertas": 253
   },
   {
    "empresa": "Parexel",
@@ -171,20 +171,20 @@
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 358
+   "ofertas": 357
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 6
+   "ofertas": 9
   },
   {
    "empresa": "Novartis",
    "tipo": "html",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "conservadas": 32
+   "conservadas": 31
   },
   {
    "empresa": "BioMarin",
@@ -197,11 +197,11 @@
    "tipo": "api_json",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "conservadas": 54
+   "conservadas": 51
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 690,
+  "publicada hace más de 30 días": 717,
   "bolsa 'Save for Later'": 13
  }
 }
