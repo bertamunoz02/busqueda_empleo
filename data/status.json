@@ -1,19 +1,18 @@
 {
- "actualizado": "2026-12-29T13:29+00:00",
+ "actualizado": "2026-12-30T12:48+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 22
+   "conservadas": 18
   },
   {
    "empresa": "Pfizer",
    "tipo": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 45
+   "ok": true,
+   "ofertas": 54
   },
   {
    "empresa": "Amgen",
@@ -110,7 +109,7 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 535
+   "ofertas": 532
   },
   {
    "empresa": "GSK",
@@ -122,7 +121,7 @@
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 221
+   "ofertas": 240
   },
   {
    "empresa": "Labcorp",
@@ -135,37 +134,37 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 85
+   "ofertas": 63
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 224
+   "ofertas": 223
   },
   {
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 94
+   "ofertas": 91
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 242
+   "ofertas": 239
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 253
+   "ofertas": 250
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 85
+   "ofertas": 87
   },
   {
    "empresa": "Takeda",
@@ -177,7 +176,7 @@
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 7
+   "ofertas": 6
   },
   {
    "empresa": "Novartis",
@@ -202,6 +201,6 @@
  ],
  "descartadas": {
   "publicada hace más de 30 días": 642,
-  "bolsa 'Save for Later'": 13
+  "bolsa 'Save for Later'": 12
  }
 }
