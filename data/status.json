@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:48+00:00",
+ "actualizado": "2026-12-31T13:04+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
@@ -11,8 +11,9 @@
   {
    "empresa": "Pfizer",
    "tipo": "workday",
-   "ok": true,
-   "ofertas": 54
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "conservadas": 53
   },
   {
    "empresa": "Amgen",
@@ -75,14 +76,13 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 3
+   "conservadas": 2
   },
   {
    "empresa": "Ipsen",
    "tipo": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 31
+   "ok": true,
+   "ofertas": 72
   },
   {
    "empresa": "Lonza",
@@ -103,25 +103,25 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 8
+   "conservadas": 7
   },
   {
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 532
+   "ofertas": 520
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 248
+   "ofertas": 237
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 240
+   "ofertas": 238
   },
   {
    "empresa": "Labcorp",
@@ -134,7 +134,7 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 63
+   "ofertas": 80
   },
   {
    "empresa": "Merck KGaA",
@@ -146,37 +146,37 @@
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 91
+   "ofertas": 93
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 239
+   "ofertas": 195
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 250
+   "ofertas": 221
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 87
+   "ofertas": 86
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 358
+   "ofertas": 353
   },
   {
    "empresa": "ICON",
    "tipo": "html",
    "ok": true,
-   "ofertas": 6
+   "ofertas": 4
   },
   {
    "empresa": "Novartis",
@@ -200,7 +200,7 @@
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 642,
-  "bolsa 'Save for Later'": 12
+  "publicada hace más de 30 días": 720,
+  "bolsa 'Save for Later'": 11
  }
 }
