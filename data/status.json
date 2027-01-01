@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-31T13:04+00:00",
+ "actualizado": "2027-01-01T13:37+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 18
+   "conservadas": 0
   },
   {
    "empresa": "Pfizer",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 53
+   "conservadas": 51
   },
   {
    "empresa": "Amgen",
@@ -27,14 +27,14 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 1
+   "conservadas": 0
   },
   {
    "empresa": "MSD",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 13
+   "conservadas": 3
   },
   {
    "empresa": "Evotec",
@@ -48,7 +48,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 1
+   "conservadas": 0
   },
   {
    "empresa": "Viatris",
@@ -76,20 +76,21 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 2
+   "conservadas": 0
   },
   {
    "empresa": "Ipsen",
    "tipo": "workday",
-   "ok": true,
-   "ofertas": 72
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "conservadas": 57
   },
   {
    "empresa": "Lonza",
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 7
+   "conservadas": 0
   },
   {
    "empresa": "Ferring",
@@ -103,25 +104,25 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 7
+   "conservadas": 0
   },
   {
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 520
+   "ofertas": 517
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 237
+   "ofertas": 234
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 238
+   "ofertas": 239
   },
   {
    "empresa": "Labcorp",
@@ -134,13 +135,13 @@
    "empresa": "Fortrea",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 80
+   "ofertas": 79
   },
   {
    "empresa": "Merck KGaA",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 223
+   "ofertas": 221
   },
   {
    "empresa": "Eli Lilly",
@@ -152,25 +153,25 @@
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 195
+   "ofertas": 199
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 221
+   "ofertas": 234
   },
   {
    "empresa": "Parexel",
    "tipo": "html",
    "ok": true,
-   "ofertas": 86
+   "ofertas": 80
   },
   {
    "empresa": "Takeda",
    "tipo": "html",
    "ok": true,
-   "ofertas": 353
+   "ofertas": 352
   },
   {
    "empresa": "ICON",
@@ -183,7 +184,7 @@
    "tipo": "html",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "conservadas": 31
+   "conservadas": 30
   },
   {
    "empresa": "BioMarin",
@@ -196,11 +197,11 @@
    "tipo": "api_json",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "conservadas": 47
+   "conservadas": 32
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 720,
+  "publicada hace más de 30 días": 697,
   "bolsa 'Save for Later'": 11
  }
 }
