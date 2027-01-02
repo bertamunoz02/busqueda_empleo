@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:37+00:00",
+ "actualizado": "2027-01-02T12:10+00:00",
  "fuentes": [
   {
    "empresa": "IQVIA",
@@ -13,7 +13,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 51
+   "conservadas": 50
   },
   {
    "empresa": "Amgen",
@@ -34,7 +34,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 3
+   "conservadas": 0
   },
   {
    "empresa": "Evotec",
@@ -83,7 +83,7 @@
    "tipo": "workday",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 57
+   "conservadas": 35
   },
   {
    "empresa": "Lonza",
@@ -95,9 +95,8 @@
   {
    "empresa": "Ferring",
    "tipo": "workday",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "conservadas": 13
+   "ok": true,
+   "ofertas": 13
   },
   {
    "empresa": "Sartorius",
@@ -110,19 +109,19 @@
    "empresa": "Roche",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 517
+   "ofertas": 514
   },
   {
    "empresa": "GSK",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 234
+   "ofertas": 236
   },
   {
    "empresa": "Thermo Fisher (PPD)",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 239
+   "ofertas": 245
   },
   {
    "empresa": "Labcorp",
@@ -147,19 +146,19 @@
    "empresa": "Eli Lilly",
    "tipo": "sitemap",
    "ok": true,
-   "ofertas": 93
+   "ofertas": 91
   },
   {
    "empresa": "AstraZeneca",
    "tipo": "html",
    "ok": true,
-   "ofertas": 199
+   "ofertas": 198
   },
   {
    "empresa": "Sanofi",
    "tipo": "html",
    "ok": true,
-   "ofertas": 234
+   "ofertas": 229
   },
   {
    "empresa": "Parexel",
@@ -190,18 +189,18 @@
    "empresa": "BioMarin",
    "tipo": "html",
    "ok": true,
-   "ofertas": 38
+   "ofertas": 37
   },
   {
    "empresa": "Medpace",
    "tipo": "api_json",
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "conservadas": 32
+   "conservadas": 27
   }
  ],
  "descartadas": {
-  "publicada hace más de 30 días": 697,
+  "publicada hace más de 30 días": 710,
   "bolsa 'Save for Later'": 11
  }
 }
